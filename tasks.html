@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Task Manager</h1>
+</header>
+
+<main>
+
+    <h2>Add a Task</h2>
+
+    <!-- Task Input -->
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a new task"
+    >
+
+    <button onclick="addTask()">
+        Add Task
+    </button>
+
+    <h2>Your Tasks</h2>
+
+    <!-- Task List -->
+    <ul id="taskList">
+    </ul>
+
+    <br>
+
+    <!-- Navigation -->
+    <a href="summary.html">
+        <button>View Summary</button>
+    </a>
+
+</main>
+
+<!-- JavaScript -->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
